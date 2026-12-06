@@ -1,0 +1,7 @@
+data/
+results/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.joblib
+resultados.zip
