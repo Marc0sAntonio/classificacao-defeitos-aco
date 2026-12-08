@@ -51,6 +51,76 @@ requirements.txt                      # dependências
 README.md                             # documentação e referência
 ```
 
+## Execução local
+
+Também é possível executar o projeto localmente, sem utilizar o Google Colab.
+
+### 1. Clonar o repositório
+```bash
+git clone https://github.com/Marc0sAntonio/classificacao-defeitos-aco.git
+cd classificacao-defeitos-aco
+```
+### 2. Criar um ambiente virtual
+
+Recomenda-se utilizar um ambiente virtual para isolar as dependências do projeto.
+
+Linux / macOS:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+Windows (PowerShell):
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+```
+
+### 3. Instalar as dependências
+
+Com o ambiente virtual ativado, execute:
+
+```bash
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+### 4. Obter a base de dados
+
+Baixe a base <a href="https://faculty.neu.edu.cn/songkechen/zh_CN/zdylm/263270/list/index.htm">NEU-CLS</a> pela página oficial dos autores.
+
+Utilize a versão NEU-CLS, e não NEU-DET ou NEU-CLS-64.
+
+Siga as instruções de organização dos arquivos e extração indicadas no notebook.
+
+### 5. Executar o projeto
+
+Abra o notebook:
+
+```bash
+jupyter notebook notebooks/classificacao_defeitos.ipynb
+```
+
+Se o Jupyter não estiver instalado no ambiente, instale-o com:
+
+```bash
+pip install notebook
+```
+
+Execute as células em ordem para realizar o processamento, treinamento, validação e avaliação do modelo.
+
+### 6. Desativar o ambiente virtual
+
+Ao terminar:
+
+```bash
+deactivate
+```
+
+Observação: os resultados e arquivos gerados são salvos conforme os caminhos definidos no notebook. A execução local exige que a base NEU-CLS esteja disponível e corretamente configurada.
+
 ## Base e referência científica
 
 Song, Kechen; Yan, Yunhui. **A noise robust method based on completed local binary patterns for hot-rolled steel strip surface defects**. *Applied Surface Science*, 285, 858–864, 2013. DOI: [10.1016/j.apsusc.2013.09.002](https://doi.org/10.1016/j.apsusc.2013.09.002).
